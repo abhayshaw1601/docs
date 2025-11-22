@@ -1,43 +1,77 @@
-# Mintlify Starter Kit
+# AI Provenance Pro Documentation
 
-Use the starter kit to get your docs deployed and ready to customize.
+## Overview
 
-Click the green **Use this template** button at the top of this repo to copy the Mintlify starter kit. The starter kit contains examples with
+AI Provenance Pro is a blockchain-based infrastructure layer for AI model provenance, compliance, and monetization. Built on Sui blockchain and Walrus decentralized storage, it provides immutable proof of AI model authenticity, automated EU AI Act compliance, and fair creator compensation through smart contract-enforced royalties.
 
-- Guide pages
-- Navigation
-- Customizations
-- API reference pages
-- Use of popular components
+## Documentation Structure
 
-**[Follow the full quickstart guide](https://starter.mintlify.com/quickstart)**
+### Getting Started
+- [Installation Guide](./installation.md)
+- [Quick Start](./quickstart.md)
+- [Configuration](./configuration.md)
 
-## Development
+### Core Features
+- [Repository Management](./features/repositories.md)
+- [Model Versioning](./features/versioning.md)
+- [TEE Verification](./features/verification.md)
+- [Provenance Certificates](./features/certificates.md)
+- [Fork & Royalties](./features/fork-royalties.md)
+- [Marketplace](./features/marketplace.md)
 
-Install the [Mintlify CLI](https://www.npmjs.com/package/mint) to preview your documentation changes locally. To install, use the following command:
+### CLI Reference
+- [Command Overview](./cli/overview.md)
+- [create-repository](./cli/create-repository.md)
+- [commit](./cli/commit.md)
+- [verify](./cli/verify.md)
+- [certificate](./cli/certificate.md)
+- [fork](./cli/fork.md)
+- [storefront](./cli/storefront.md)
+- [pull](./cli/pull.md)
+- [inspect](./cli/inspect.md)
 
-```
-npm i -g mint
-```
+### Architecture
+- [System Architecture](./architecture/overview.md)
+- [Smart Contracts](./architecture/smart-contracts.md)
+- [Storage Layer](./architecture/storage.md)
+- [Security Model](./architecture/security.md)
 
-Run the following command at the root of your documentation, where your `docs.json` is located:
+### Compliance
+- [EU AI Act Compliance](./compliance/eu-ai-act.md)
+- [Audit Reports](./compliance/audit-reports.md)
+- [Trust Scoring](./compliance/trust-scoring.md)
 
-```
-mint dev
-```
+### API Reference
+- [TypeScript SDK](./api/typescript-sdk.md)
+- [Move Contract API](./api/move-contracts.md)
 
-View your local preview at `http://localhost:3000`.
+### Guides
+- [Creating Your First Repository](./guides/first-repository.md)
+- [Verifying Model Authenticity](./guides/verification.md)
+- [Monetizing Your Models](./guides/monetization.md)
+- [Forking and Attribution](./guides/forking.md)
 
-## Publishing changes
+## Key Concepts
 
-Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/settings/organization/github-app) to propagate changes from your repo to your deployment. Changes are deployed to production automatically after pushing to the default branch.
+### Immutable Provenance
+Every AI model committed to the system receives a cryptographic proof of authenticity that cannot be altered or deleted. This creates an immutable chain of custody from creation to deployment.
 
-## Need help?
+### Decentralized Storage
+Models are sharded and stored across the Walrus decentralized storage network, ensuring censorship resistance and permanent availability without relying on centralized infrastructure.
 
-### Troubleshooting
+### Automated Compliance
+The system automatically generates EU AI Act compliance certificates, eliminating manual paperwork and reducing regulatory risk for AI developers and deployers.
 
-- If your dev environment isn't running: Run `mint update` to ensure you have the most recent version of the CLI.
-- If a page loads as a 404: Make sure you are running in a folder with a valid `docs.json`.
+### Fair Monetization
+Smart contracts enforce automatic royalty payments to original creators when models are forked and sold, solving the open-source monetization problem.
 
-### Resources
-- [Mintlify documentation](https://mintlify.com/docs)
+## Quick Links
+
+- [GitHub Repository](https://github.com/abhayshaw1601/move)
+- [Sui Explorer](https://suiexplorer.com/txblock/)
+- [Walrus Documentation](https://docs.walrus.site/)
+- [Support & Community](./support.md)
+
+## License
+
+MIT License - See LICENSE file for details
